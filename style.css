@@ -1,0 +1,237 @@
+/* AIMC Mascot Theme CSS */
+
+/* Global styles */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #0F0F0F; /* Dark futuristic background */
+  color: #FFFFFF;      /* White text for readability */
+}
+
+/* Header */
+header {
+  background: #1A1A1A;
+  padding: 30px;
+  text-align: center;
+  border-bottom: 3px solid #FFA500; /* Golden orange accent */
+}
+
+.header-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(255,165,0,0.7); /* orange glow */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3em;
+  color: #FFA500; /* Mascot body color */
+}
+
+header p {
+  font-size: 1.2em;
+  color: #00BFFF; /* Mascot glowing eyes */
+}
+
+/* Navigation */
+nav {
+  background: #111111;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  border-bottom: 2px solid #00BFFF;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #FFA500; /* Golden orange hover */
+}
+
+/* Sections */
+section {
+  padding: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  color: #FFA500; /* Golden orange headings */
+  margin-bottom: 15px;
+}
+
+section p, section li {
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+/* Flex layout for text + image side by side */
+.flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap; /* responsive */
+}
+
+.text-box {
+  flex: 1;
+}
+
+.image-box {
+  flex: 1;
+  text-align: center;
+}
+
+.image-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,191,255,0.6); /* blue glow */
+}
+#metrics {
+  padding: 50px;
+  text-align: center;
+}
+
+#metrics h2 {
+  color: #FFA500;
+  margin-bottom: 30px;
+}
+
+.metrics-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.metric-box {
+  background: #1A1A1A;
+  border: 2px solid #00BFFF;
+  border-radius: 12px;
+  padding: 20px;
+  width: 180px;
+  box-shadow: 0 0 15px rgba(0,191,255,0.6);
+  transition: transform 0.2s ease;
+}
+
+.metric-box:hover {
+  transform: scale(1.05);
+}
+
+.metric-box h3 {
+  margin: 0;
+  color: #FFA500;
+  font-size: 1.2em;
+}
+
+.metric-box p {
+  margin: 10px 0 0;
+  font-size: 1.1em;
+  color: #00BFFF;
+}
+/* Buy Button */
+.buy-button {
+  display: inline-block;
+  background: #FFA500; /* Golden orange button */
+  color: #000000;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.buy-button:hover {
+  background: #00BFFF; /* Electric blue hover */
+  color: #FFFFFF;
+  box-shadow: 0 0 15px rgba(0,191,255,0.7);
+}
+
+/* Dexscreener Chart */
+#chart iframe {
+  margin-top: 20px;
+  box-shadow: 0 0 25px rgba(0,191,255,0.6); /* Blue glow */
+  border-radius: 12px;
+}
+
+/* Community Links */
+.social-links a {
+  color: #00BFFF; /* Blue links */
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #FFA500; /* Orange hover */
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #1A1A1A;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  border-top: 3px solid #FFA500;
+  color: #AAAAAA;
+}
+.metrics-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.metric-box {
+  background: #1A1A1A;
+  border: 2px solid #00BFFF;
+  border-radius: 12px;
+  padding: 15px;
+  width: 150px; /* smaller width so they fit on mobile */
+  box-shadow: 0 0 15px rgba(0,191,255,0.6);
+  transition: transform 0.2s ease;
+}
+
+.metric-box:hover {
+  transform: scale(1.05);
+}
+
+.metric-box h3 {
+  margin: 0;
+  color: #FFA500;
+  font-size: 1em;
+}
+
+.metric-box p {
+  margin: 8px 0 0;
+  font-size: 0.95em;
+  color: #00BFFF;
+}
+
+/* Responsive tweak: shrink boxes further on very small screens */
+@media (max-width: 480px) {
+  .metric-box {
+    width: 120px;
+    padding: 10px;
+    font-size: 0.85em;
+  }
+}
